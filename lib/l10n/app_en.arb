@@ -1,0 +1,10 @@
+{
+  "@@locale": "en",
+
+  "appName": "QURAA",
+  "welcome": "Welcome",
+  "login": "Login",
+  "logout": "Logout",
+  "continueText": "Continue",
+  "cancel": "Cancel"
+}

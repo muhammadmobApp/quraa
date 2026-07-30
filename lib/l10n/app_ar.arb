@@ -1,0 +1,10 @@
+{
+  "@@locale": "ar",
+
+  "appName": "قراء",
+  "welcome": "مرحبًا",
+  "login": "تسجيل الدخول",
+  "logout": "تسجيل الخروج",
+  "continueText": "متابعة",
+  "cancel": "إلغاء"
+}

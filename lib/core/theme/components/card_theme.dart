@@ -10,7 +10,17 @@ class AppCardTheme {
     color: AppColors.surface,
     elevation: 0,
     margin: EdgeInsets.zero,
+    shape: RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(
+        AppSpacing.radiusLg,
+      ),
+    ),
+  );
 
+  static CardThemeData get dark => CardThemeData(
+    color: AppColors.darkSurface,
+    elevation: 0,
+    margin: EdgeInsets.zero,
     shape: RoundedRectangleBorder(
       borderRadius: BorderRadius.circular(
         AppSpacing.radiusLg,

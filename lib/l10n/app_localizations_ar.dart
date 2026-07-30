@@ -7,4 +7,22 @@ import 'app_localizations.dart';
 /// The translations for Arabic (`ar`).
 class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
+
+  @override
+  String get appName => 'قراء';
+
+  @override
+  String get welcome => 'مرحبًا';
+
+  @override
+  String get login => 'تسجيل الدخول';
+
+  @override
+  String get logout => 'تسجيل الخروج';
+
+  @override
+  String get continueText => 'متابعة';
+
+  @override
+  String get cancel => 'إلغاء';
 }

@@ -65,4 +65,63 @@ class AppInputTheme {
       ),
     ),
   );
+
+  static InputDecorationTheme get dark => InputDecorationTheme(
+    filled: true,
+    fillColor: AppColors.darkSurface,
+
+    contentPadding: const EdgeInsets.symmetric(
+      horizontal: AppSpacing.md,
+      vertical: AppSpacing.md,
+    ),
+
+    hintStyle: AppTextStyles.bodyMedium.copyWith(
+      color: AppColors.darkTextSecondary,
+    ),
+
+    border: OutlineInputBorder(
+      borderRadius: BorderRadius.circular(
+        AppSpacing.radiusMd,
+      ),
+      borderSide: BorderSide.none,
+    ),
+
+    enabledBorder: OutlineInputBorder(
+      borderRadius: BorderRadius.circular(
+        AppSpacing.radiusMd,
+      ),
+      borderSide: const BorderSide(
+        color: AppColors.darkSurface,
+      ),
+    ),
+
+    focusedBorder: OutlineInputBorder(
+      borderRadius: BorderRadius.circular(
+        AppSpacing.radiusMd,
+      ),
+      borderSide: const BorderSide(
+        color: AppColors.primaryLight,
+        width: 2,
+      ),
+    ),
+
+    errorBorder: OutlineInputBorder(
+      borderRadius: BorderRadius.circular(
+        AppSpacing.radiusMd,
+      ),
+      borderSide: const BorderSide(
+        color: AppColors.error,
+      ),
+    ),
+
+    focusedErrorBorder: OutlineInputBorder(
+      borderRadius: BorderRadius.circular(
+        AppSpacing.radiusMd,
+      ),
+      borderSide: const BorderSide(
+        color: AppColors.error,
+        width: 2,
+      ),
+    ),
+  );
 }
