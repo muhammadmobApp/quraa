@@ -22,7 +22,11 @@ class MyApp
   ) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
+
       theme: AppTheme.light,
+      darkTheme: AppTheme.dark,
+      themeMode: ThemeMode.dark,
+
       home: Scaffold(
         appBar: AppBar(
           title: const Text(

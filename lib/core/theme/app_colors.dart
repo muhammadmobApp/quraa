@@ -22,6 +22,19 @@ class AppColors {
   );
   static const Color surface = Colors.white;
 
+  // Dark Theme
+  static const Color darkBackground = Color(
+    0xFF121212,
+  );
+  static const Color darkSurface = Color(
+    0xFF1E1E1E,
+  );
+
+  static const Color darkTextPrimary = Colors.white;
+  static const Color darkTextSecondary = Color(
+    0xFFB0B0B0,
+  );
+
   // Text
   static const Color textPrimary = Color(
     0xFF212121,
