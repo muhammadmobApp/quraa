@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:quraa/l10n/app_localizations.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:quraa/l10n/app_localizations.dart';
+
 import 'core/theme/app_theme.dart';
 
 void
@@ -42,12 +43,10 @@ class QuraaApp
                 (
                   context,
                 ) {
-                  return Center(
-                    child: Text(
-                      AppLocalizations.of(
-                        context,
-                      )!.appName,
-                    ),
+                  return Text(
+                    AppLocalizations.of(
+                      context,
+                    )!.appName,
                   );
                 },
           ),
